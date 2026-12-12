@@ -11,11 +11,11 @@
 
 - 💻 <b>I'M ALSO TYPING "100" WORDS PER MINUTE => https://10fastfingers.com/share-badge/1_BM</b>
 
-<h3 align="left">Find me in Social media :</h3>
+<!-- <h3 align="left">Find me in Social media :</h3>
 <p align="left">
 <a href="https://www.linkedin.com/in/rayane-bouchair-904a2b224" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/rayane-bouchair-904a2b224" height="30" width="40" /></a>
 <a href="https://www.facebook.com/profile.php?id=100087405811151" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="rayane bouchair" height="30" width="40" /></a>
-<a href="https://instagram.com/rayaneeryn" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="rayaneeryn" height="30" width="40" /></a>
+<a href="https://instagram.com/rayaneeryn" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="rayaneeryn" height="30" width="40" /></a> -->
 </p>
 <h2 align="center">SOME CERTIFICATES FROM UDEMY 📕:</h2>
 <img align="left" width="140px" src="https://udemy-certificate.s3.amazonaws.com/image/UC-b708bb62-43d1-4fa6-9596-b441d2bb4cc4.jpg?v=1675464152000" alt="Certificate 1">
